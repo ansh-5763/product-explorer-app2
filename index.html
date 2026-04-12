@@ -1,16 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Product Explorer</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopScope | Pro Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
-  <h1>🛍 Product Explorer</h1>
+    <header>
+        <div class="header-container">
+            <h1><i class="fa-solid fa-bolt"></i> Shop<span>Scope</span></h1>
+            <p>Premium Product Discovery Engine</p>
+        </div>
+    </header>
 
-  <div id="productContainer"></div>
+    <main class="container">
+        <div class="glass-controls">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search for products...">
+            </div>
 
-  <script src="script.js"></script>
+            <div class="filter-group">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                </select>
+
+                <select id="sortPrice">
+                    <option value="default">Sort By</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+
+                <button id="toggleTheme" class="square-btn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="loading" class="loader">
+            <div class="spinner"></div>
+            <p>Syncing Inventory...</p>
+        </div>
+
+        <div id="productContainer"></div>
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-card">
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
