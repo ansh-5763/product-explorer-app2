@@ -7,6 +7,11 @@ The application provides a smooth and visually appealing user experience with a 
 
 ---
 
+## 🌐 Live Demo
+👉 https://product-explorer-app2.vercel.app
+
+---
+
 ## 🔗 API Used
 DummyJSON API: https://dummyjson.com/products
 
