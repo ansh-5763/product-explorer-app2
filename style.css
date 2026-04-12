@@ -39,7 +39,6 @@ header h1 span {
     color: #93c5fd; 
 }
 
-/* CONTAINER FIX: Overlap manage karne ke liye */
 .container {
     max-width: 1200px;
     margin: -40px auto 0;
@@ -47,24 +46,20 @@ header h1 span {
     position: relative;
     z-index: 10;
 }
-
-/* CONTROLS FIX: Alignment aur Distribution yahan set hogi */
 .glass-controls {
     background: var(--card);
     padding: 15px 25px;
     border-radius: 16px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
     display: flex;
-    justify-content: space-between; /* Isse search left aur filters right rahenge */
-    align-items: center;
+    justify-content: space-between;
     gap: 20px;
     border: 1px solid var(--border);
-    flex-wrap: nowrap; /* Wrap hata diya taaki overlap na ho */
+    flex-wrap: nowrap;
 }
 
-/* SEARCH BOX FIX: Width control */
 .search-box {
-    flex: 0 1 450px; /* Max width limit kar di */
+    flex: 0 1 450px; 
     position: relative;
 }
 
@@ -87,7 +82,6 @@ header h1 span {
     font-size: 1rem;
 }
 
-/* FILTER GROUP FIX: Buttons ko right side align karne ke liye */
 .filter-group {
     display: flex;
     gap: 12px;
@@ -105,11 +99,10 @@ select {
     min-width: 140px;
 }
 
-/* SQUARE DARK MODE BUTTON FIX */
 .square-btn {
     width: 48px;
     height: 48px;
-    border-radius: 0 !important; /* Sharp Square */
+    border-radius: 0 !important;
     background: var(--primary);
     color: white;
     border: none;
@@ -119,14 +112,13 @@ select {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-shrink: 0; /* Button chota nahi hoga */
+    flex-shrink: 0;
 }
 
 .square-btn:hover { 
     background: #1d4ed8; 
 }
 
-/* GRID SYSTEM */
 #productContainer {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -134,7 +126,6 @@ select {
     padding: 40px 0;
 }
 
-/* PRODUCT CARD */
 .card {
     background: var(--card);
     border-radius: 20px;
@@ -177,7 +168,6 @@ select {
     cursor: pointer;
 }
 
-/* MODAL STYLING */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -203,7 +193,6 @@ select {
     display: none; 
 }
 
-/* LOADER */
 .loader {
     text-align: center;
     padding: 50px;
